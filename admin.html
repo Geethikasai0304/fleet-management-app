@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+content="width=device-width,initial-scale=1.0">
+<title>admin dashboard</title>
+<link rel="stylesheet"
+href="style.css">
+    </head>
+    <body>
+
+        <nav>
+            <select id="filter-category">
+                <option value="">filter by category</option>
+                <option value="auto">auto</option>
+                <option value="car">car</option>
+                <option value="turck">truck</option>
+              <option value="bus">bus</option>
+              
+            </select>
+            <button id="clear-filter-btn">clear filter</button>
+
+        </nav>
+        <div class="main-container">      
+             <div class="sidebar">
+                <h3>add fleet</h3>
+                <input type="text" id="reg-no" placeholder="
+                reg-no">
+                <select id ="category">
+                    <option value=""></option>
+                    <option value="auto"auto></option>
+                    <option value="truck"></option>
+                    <option value=""bus"></option>
+                    <input type="text"
+                    id="driver-name" placeholder="driver name">
+                    <select id ="is -available"></select>
+                    <option value="true">unvailable</option>
+                    <option value="false">unavailable</option>
+                    <button id="add-fleet-btn">add fleet</button>
+                    </select>
+             </div>
+             <div id=""fleet-container"
+             class"content"></div>
+        </div>
+        <script src=""admin.js"></script>
+    </body>
+</html>
